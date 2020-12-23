@@ -10,4 +10,9 @@ Give a list of supplies and software needed, Ex:
 Give an explanation of the 1st concept that is needed to understand the workshop. A concept could be talking about how an ultrasonic sensor works and how it fits in with the workshop.  
 # Concept 2...
 Add as many concepts as needed... maybe add a picture too  
-![jkkjkjkjkj](https://imgur.com/fiO3nyR.png) kjljjlkjk
+![test image](https://imgur.com/fiO3nyR.png)  
+`main(){  
+dispense();  
+}`
+# Troubleshooting
+What are some common problems that people could run into?
